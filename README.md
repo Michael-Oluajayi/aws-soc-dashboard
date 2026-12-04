@@ -35,4 +35,4 @@ This project deploys a Security Operations Center (SOC) monitoring setup on AWS 
 This project taught me how to set up real-time security monitoring on AWS. I learned how CloudTrail captures every action in an account, how to route alerts through SNS, and how to build detection rules using CloudWatch alarms — skills directly used by SOC analysts every day.
 
 ## Author
-Michael Olu-Ajayi — Aspiring Cloud Security Engineer
+[Michael Olu-Ajayi](https://www.linkedin.com/in/michael-oluajayi/) | Cloud Security | CompTIA Security+
